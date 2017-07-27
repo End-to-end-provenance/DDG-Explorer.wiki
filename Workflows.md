@@ -12,13 +12,13 @@ These variables are modified using .ddg.set() and .ddg.get().
 * ddg.infilenodes.
 This is the list of files read by the R script being run. This list is built up through calls in .ddg.create.file.read.nodes.and.edges.
 
-ddg.outfilenodes.
+* ddg.outfilenodes.
 This is the list of files written by the R script being run. This list is built up through calls in .ddg.create.file.write.nodes.and.edges.
 
-ddg.hashtable.
+* ddg.hashtable.
 This is the data frame containing file reads and writes of the R script being run.
 
-ddg.hasfilenodes.
+* ddg.hasfilenodes.
 This is a boolean which denotes whether there are any file accesses made by the R script being run.
 
 ## Related Classes
