@@ -60,3 +60,9 @@ This class is a modified version of PrefuseGraphBuilder.java for use in workflow
 
 * laser.ddg.workflow.visualizer/WorkflowLayout.java.
 This class is a slightly modified version of DDGLayout.java for use in workflows.
+
+* laser.ddg.workflow.visualizer/ExpandCollapseWorkflowControl.java
+This class is a slightly modified version of ExpandCollapseControl.java for use in workflows.
+
+* laser.ddg.workflow.visualizer/DisplayWorkflowWithOverview.java
+This class is a slightly modified version of DisplayWithOverview.java for use in workflows.
