@@ -25,22 +25,22 @@ This is a boolean which denotes whether there are any file accesses made by the 
 
 These classes allow DDGExplorer to display workflows visually.
 
-* laser.ddg/ScriptNode.java.
+* laser.ddg.workflow/ScriptNode.java.
 This class implements Node.java. It is used for the script nodes in a file workflow.
 
-* laser.ddg/Workflow.java.
+* laser.ddg.workflow/Workflow.java.
 This class is a data structure that contains the file and script nodes to be used in a workflow. Using this, a workflow can be organized and assembled so that it encompasses only a section of the nodes in the hashtable.
 
-* laser.ddg/WorkflowEdge.java.
+* laser.ddg.workflow/WorkflowEdge.java.
 This class is employed by Workflow.java. It contains information about an edge in a workflow: Its source, target, and type.
 
 * laser.ddg.commands/FindIdenticalObjectsCommand.java.
 This class is the command used for creating the workflow drop down menu. It is used both for creating the initial menu, as well as creating and loading the workflow object and displaying it on a mouse click.
 
-* laser.ddg.gui/WorkflowPanel.java.
+* laser.ddg.workflow.gui/WorkflowPanel.java.
 This class is a slightly modified version of DDGPanel.java for use in workflows.
 
-* laser.ddg.gui/WorkflowToolbar.java.
+* laser.ddg.workflow.gui/WorkflowToolbar.java.
 This class is a slightly modified version of DDGToolbar.java for use in workflows.
 
 * laser.ddg.persist/HashtableEntry.java.
@@ -52,11 +52,11 @@ This class is a slightly modified version of ViewFinderBorders.java for use in w
 * laser.ddg.persist/ViewWorkflowFinderListener.java.
 This class is a slightly modified version of ViewFinderListener.java for use in workflows.
 
-* laser.ddg.visualizer/WorkflowDisplay.java.
+* laser.ddg.workflow.visualizer/WorkflowDisplay.java.
 This class is a modified version of DDGDisplay.java for use in workflows.
 
-* laser.ddg.visualizer/WorkflowGraphBuilder.java.
+* laser.ddg.workflow.visualizer/WorkflowGraphBuilder.java.
 This class is a modified version of PrefuseGraphBuilder.java for use in workflows.
 
-* laser.ddg.visualizer/WorkflowLayout.java.
+* laser.ddg.workflow.visualizer/WorkflowLayout.java.
 This class is a slightly modified version of DDGLayout.java for use in workflows.
