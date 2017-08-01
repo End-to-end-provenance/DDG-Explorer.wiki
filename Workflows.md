@@ -6,21 +6,6 @@ DDGExplorer and RDataTracker now support workflows. A workflow is similar to the
 The command necessary to display a workflow in DDGExplorer is “Display File Workflow.” It is an item in the file dropdown menu on the toolbar, and can be accessed regardless if any files are currently open in DDGExplorer. When the user mouses over it, the mouseEntered function in DDGExplorer's FindIdenticalObjects object is run. This function reads from hashtable.json in the user's .ddg directory and loads the nodes from the workflow into memory based on hashtable entries. A further dropdown menu appears that displays all the scripts it is possible to display a workflow for. When the user clicks on one, the workflow is loaded and displayed using a set of workflow classes, similar to the existing classes used for displaying a DDG. This workflow is made up of all files and scripts that share some sort of connection to the script that was clicked on, regardless of the number of intermediary nodes between them.
 When the workflow is displayed, clicking on a script node will call the function used to display DDGs, and the corresponding DDG will be displayed. Other than this new feature, interacting with a workflow in DDGExplorer is almost exactly the same as interacting with a DDG. Certain commands which are irrelevant to workflows are disabled, such as displaying file line numbers, but most function identically.
 
-## Related Variables
-These variables are modified using .ddg.set() and .ddg.get().
-
-* ddg.infilenodes.
-This is the list of files read by the R script being run. This list is built up through calls in .ddg.create.file.read.nodes.and.edges.
-
-* ddg.outfilenodes.
-This is the list of files written by the R script being run. This list is built up through calls in .ddg.create.file.write.nodes.and.edges.
-
-* ddg.hashtable.
-This is the data frame containing file reads and writes of the R script being run.
-
-* ddg.hasfilenodes.
-This is a boolean which denotes whether there are any file accesses made by the R script being run.
-
 ## Related Classes
 
 These classes allow DDGExplorer to display workflows visually.
