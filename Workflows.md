@@ -46,10 +46,10 @@ This class is a slightly modified version of DDGToolbar.java for use in workflow
 * laser.ddg.persist/HashtableEntry.java.
 This class represents an entry in the hashtable.json file. It acts as a container for all the items in a hashtable.json file.
 
-* laser.ddg.persist/ViewWorkflowFinderBorders.java.
+* laser.ddg.workflow.visualizer/ViewWorkflowFinderBorders.java.
 This class is a slightly modified version of ViewFinderBorders.java for use in workflows.
 
-* laser.ddg.persist/ViewWorkflowFinderListener.java.
+* laser.ddg.workflow.visualizer/ViewWorkflowFinderListener.java.
 This class is a slightly modified version of ViewFinderListener.java for use in workflows.
 
 * laser.ddg.workflow.visualizer/WorkflowDisplay.java.
